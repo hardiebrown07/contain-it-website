@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://storage-site-demo.vercel.app/sitemap.xml

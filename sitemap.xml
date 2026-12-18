@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://storage-site-demo.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/storages</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/locations</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/contact</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/faq</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/business-storage</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/storage-pods</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/product-5ft</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/product-7ft</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/product-10ft</loc><priority>0.8</priority></url>
+  <url><loc>https://storage-site-demo.vercel.app/product-20ft</loc><priority>0.8</priority></url>
+</urlset>
